@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0F172A">
+  <script>try{var t=localStorage.getItem('r308-theme');if(t==='light'||t==='dark'){document.documentElement.dataset.theme=t;}}catch(e){}</script>
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Room 308">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="description" content="Room 308 Mess Manager - members, attendance, menu, bills, payments and reports for a shared mess.">
+  <title>Room 308 Mess Manager</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/css/style.css">
+  <style>html,body{margin:0;background:#0F172A;color:#F1F5F9}html[data-theme="light"],html[data-theme="light"] body{background:#F8FAFC;color:#0F172A}</style>
+  <link rel="modulepreload" href="/js/core.js">
+  <link rel="modulepreload" href="/js/icons.js">
+  <link rel="modulepreload" href="/js/views-main.js">
+  <link rel="modulepreload" href="/js/views-finance.js">
+  <link rel="modulepreload" href="/js/views-other.js">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div class="boot" role="status" aria-live="polite">
+      <div class="boot-badge"><img src="/assets/icon.svg" alt=""></div>
+      <div class="boot-name">Room 308 Mess Manager</div>
+      <div class="boot-bar"><span></span></div>
+      <div class="boot-sub">Getting your mess ready</div>
+    </div>
+  </div>
+  <div id="toasts" aria-live="polite"></div>
+  <noscript>This application needs JavaScript. Enable it to continue.</noscript>
+</body>
+</html>
