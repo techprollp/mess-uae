@@ -1,0 +1,6 @@
+node_modules/
+site.json
+.wrangler/
+.dev.vars
+*.log
+/freebuff-sites-build/
